@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Troubleshooting
+    url: https://droidfiles.app/troubleshooting/
+    about: Phone does not appear in Finder? Start here.
+  - name: Licenses, purchases and refunds
+    url: https://droidfiles.app/contact/
+    about: Contact us privately. Please do not post license keys or order numbers in public issues.
