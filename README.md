@@ -22,6 +22,10 @@
 > [Cetemen Tech](https://github.com/Cetemen-Tech). This repository is the public place for bug reports, feature
 > requests and release notes. To get the app, use the [download page](https://droidfiles.app/download/).
 
+https://github.com/user-attachments/assets/2b11ac4f-24d6-4776-90ab-687a243bcd32
+
+▶ Watch the short demo on YouTube: https://youtu.be/MQURbZQMTI0
+
 ![An Android phone open in the Finder sidebar, with the DroidFiles window showing the USB connection](assets/finder.jpg)
 
 ## What it does
